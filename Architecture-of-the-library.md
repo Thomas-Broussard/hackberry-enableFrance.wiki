@@ -1,5 +1,3 @@
-# Architecture of the library
-
 The Hackberry library seems huge, but in fact it is structured to make each feature independent.
 The lib is divided in 2 parts : 
 * Drivers : Contains all independent features
