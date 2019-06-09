@@ -35,12 +35,18 @@ git clone https://github.com/Thomas-Broussard/hackberry-enableFrance.git
 
 2. Select folder <i><b>hackberry-enableFrance/_main_program/</b></i>
 
-3. Click on Build to compile the code
 
+3. Open the file <i><b>src/main.cpp/</b></i>
 
-4. Plug your device (Hackberry Hand or Arduino Nano)
+4. Replace line 67 ( <i><b>hackberry.init();</i> ) by : 
+* For a left hand : <i><b>hackberry.init(RIGHT_HAND,TYPE_IR_SENSOR);</b></i>
+* For a right hand : <i><b>hackberry.init(LEFT_HAND,TYPE_IR_SENSOR);</b></i>
 
-5. Click on Upload to load program on the device
+5. Click on Build to compile the code
+
+6. Plug your device (Hackberry Hand or Arduino Nano)
+
+7. Click on Upload to load program on the device
 
 ![Product Name Screen Shot](https://docs.platformio.org/en/latest/_images/platformio-ide-vscode-build-project.png)
 
