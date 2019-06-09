@@ -30,17 +30,16 @@ git clone https://github.com/Thomas-Broussard/hackberry-enableFrance.git
 ```
 
 ### Upload the files on your hand 
-1. Connect your hand through USB cable to your PC
 
-2. On Visual Studio code, click on <i>File > Open Folder...  (Ctrl+K Ctrl+O)</i>
+1. On Visual Studio code, click on <i>File > Open Folder...  (Ctrl+K Ctrl+O)</i>
 
-3. Select folder <i><b>hackberry-enableFrance/_main_program/</b></i>
+2. Select folder <i><b>hackberry-enableFrance/_main_program/</b></i>
 
-4. Click on Build to compile the code
+3. Click on Build to compile the code
 
-5. Plug your device (Hackberry Hand or Arduino Nano)
+4. Plug your device (Hackberry Hand or Arduino Nano)
 
-6. Click on Upload to load program on the device
+5. Click on Upload to load program on the device
 
 ![Product Name Screen Shot](https://docs.platformio.org/en/latest/_images/platformio-ide-vscode-build-project.png)
 
