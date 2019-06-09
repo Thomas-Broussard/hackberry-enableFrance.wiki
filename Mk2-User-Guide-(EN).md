@@ -37,6 +37,7 @@ git clone https://github.com/Thomas-Broussard/hackberry-enableFrance.git
 
 3. Click on Build to compile the code
 
+
 4. Plug your device (Hackberry Hand or Arduino Nano)
 
 5. Click on Upload to load program on the device
