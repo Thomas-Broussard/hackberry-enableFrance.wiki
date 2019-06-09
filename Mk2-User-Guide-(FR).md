@@ -29,70 +29,66 @@ Téléchargez mon github ou clonez le répertoire depuis un terminal :
 git clone https://github.com/Thomas-Broussard/hackberry-enableFrance.git
 ```
 
-### Charger les fichiers dans votre mainUpload the files on your hand 
+### Charger les fichiers dans votre main
 
-1. On Visual Studio code, click on <i>File > Open Folder...  (Ctrl+K Ctrl+O)</i>
+1. Dans Visual Studio code, cliquez sur <i>File > Open Folder...  (Ctrl+K Ctrl+O)</i>
 
-2. Select folder <i><b>hackberry-enableFrance/_main_program/</b></i>
+2. Choisissez le dossier <i><b>hackberry-enableFrance/_main_program/</b></i>
 
-3. Click on Build to compile the code
+3. Cliquez sur "Build" pour compiler le programme
 
-4. Plug your device (Hackberry Hand or Arduino Nano)
+4. Branchez votre main à votre PC grâce au câble USB
 
-5. Click on Upload to load program on the device
+5. Cliquez sur "Upload" pour charger le programme dans l'appareil![Product Name Screen Shot](https://docs.platformio.org/en/latest/_images/platformio-ide-vscode-build-project.png)
 
-![Product Name Screen Shot](https://docs.platformio.org/en/latest/_images/platformio-ide-vscode-build-project.png)
-
-_For more details, please refer to the [PlatformIO Documentation](https://docs.platformio.org/en/latest/ide/vscode.html)_
+_Pour plus de détails, référez vous à la [Documentation PlatformIO](https://docs.platformio.org/en/latest/ide/vscode.html)_
 
 
-# 2 - Buttons operation
-
-Hackberry Hand has four operational Buttons on the top : 
+# 2 - Fonctionnement des boutons
+La main Hackberry dispose de 4 boutons sur le dessus :
 
 ![Hackberry_Hand_Buttons](https://user-images.githubusercontent.com/26286587/59158589-608f4e80-8abc-11e9-93fe-0b9df7710dcb.png)
 
-They each have two possible behaviors, depending on the type of operation performed on them:
-* Short press ( < 1 second)
-* Long press ( > 5 seconds)
+Ils ont chacun deux modes de fonctionnement possible, selon l'appui que vous effectuez dessus :
+* Appui court ( < 1 seconde)
+* Appui long ( > 5 secondes)
 
-### Lock Fingers
+### Bloquer les doigts
 
-Short press **Button 4** to block or unblock the movement of the last three fingers (middle, ring and ear)
+Faire un appui court sur le **Bouton 4** pour bloquer/débloquer le mouvement des trois derniers doigts (majeur, annulaire, auriculaire)
 
-### Thumb Move
+### Déplacer le pouce
 
-Short press **Button 3** to open or close the thumb
+Faire un appui court sur le **Bouton 3** pour ouvrir ou fermer le pouce
 
+### Etalonnage du Capteur
 
-### Sensor Calibration
+Faites un appui long sur le **Bouton 1** pour démarrer le **Mode Etalonnage du Capteur**
 
-Long press **Button 1** to start the **Sensor Calibration Mode**
+Une fois démarré, l'utilisateur devra générer une activité musculaire pendant 10 secondes (en particulier, faire des mouvements pour ouvrir ou fermer les doigts de l'appareil)
+Après les 10 secondes, le capteur sera étalonné et la main va reprendre son fonctionnement normal.
 
-Once started, the user must generate a muscular activity on the sensor for 10 seconds (make the movements necessary to open and close his prosthesis in particular).
+### Etalonnage des Servomoteurs
 
-After 10 seconds, the sensor will be calibrated and the hand will resume normal operation.
+Faites un appui long sur le **Bouton 2** pour démarrer le **Mode Etalonnage des Servomoteurs**
 
-### Servomotors Calibration
+Une fois démarré, l'utilisateur devra utiliser les boutons 1,2 et 3 pour définir les positions de butée de chaque servomoteur.
+Dans ce mode, le fonctionnement des boutons est donc modifié :
 
-Long press **Button 2** to start the **Servomotors Calibration Mode**
+* Appui sur le bouton 1 : ouvre le(s) doigt(s)
+* Appui sur le bouton 2 : Valider et sauvegarder la position du/des doigt(s) comme position de butée
+* Appui sur le bouton 3 : ferme le(s) doigt(s)
 
-Once started, the user will have to use buttons 1,2 and 3 to define the stop positions of each of the motors.
+Pour chaque servomoteurs, l'utilisateur devra donc :
+1. Place le(s) doigt(s) correspondant(s) en position ouverte
+2. Valider
+3. Place le(s) doigt(s) correspondant(s) en position fermée
+4. Valider
 
-In this mode, the button control is changed:
-* Button 1 pressed : close the finger(s)
-* Button 2 pressed : Validate and save the current position of the finger(s)
-* Button 3 pressed : open the finger(s)
-
-For each servomotor, the user will have to:
-1. Place the finger(s) concerned in the open position
-2. Validate
-3. Place the finger(s) concerned in the closed position
-4. Validate
-
+Ordre d'étalonnage des servomoteurs : 
 Calibration order of the servomotors:
-1. Thumb
+1. Pouce
 2. Index
-3. The other fingers (middle, ring and ear)
+3. Les trois autres doigts (majeur,annulaire, auriculaire)
 
-Once all stops have been defined, the hand will resume normal operation.
+Une fois que toutes les positions de butée sont définies, la main va reprendre son fonctionnement normal.
