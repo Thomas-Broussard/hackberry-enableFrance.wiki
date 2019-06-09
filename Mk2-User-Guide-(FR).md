@@ -18,7 +18,7 @@ Une fois installé , vous pouvez télécharger [PlatformIO](https://platformio.o
 2. Cliquez sur  "Extension(Ctrl + Shift + X)
 3. Dans la barre de recherche, cherchez « PlatformIO ».PlatformIO devrait apparaître dans les premiers résultats. 
 4. Cliquez sur "Install".
-5. QUand l'installation est finie, cliquez sur "reload" ou fermez/réouvrez Visual Studio Code.
+5. Quand l'installation est finie, cliquez sur "reload" ou fermez/réouvrez Visual Studio Code.
 
 ## Charger votre main avec PlatformIO
 
