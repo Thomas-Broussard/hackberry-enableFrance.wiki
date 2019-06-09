@@ -37,9 +37,15 @@ git clone https://github.com/Thomas-Broussard/hackberry-enableFrance.git
 
 3. Cliquez sur "Build" pour compiler le programme
 
-4. Branchez votre main à votre PC grâce au câble USB
+4. Ouvrez le fichier <i><b>src/main.cpp/</b></i>
 
-5. Cliquez sur "Upload" pour charger le programme dans l'appareil![Product Name Screen Shot](https://docs.platformio.org/en/latest/_images/platformio-ide-vscode-build-project.png)
+5. Remplacez la ligne 67 ( <i><b>hackberry.init();</i> ) par : 
+* Si vous voulez une main gauche : <i><b>hackberry.init(RIGHT_HAND,TYPE_IR_SENSOR);</b></i>
+* Si vous voulez une main droite : <i><b>hackberry.init(LEFT_HAND,TYPE_IR_SENSOR);</b></i>
+
+5. Branchez votre main à votre PC grâce au câble USB
+
+6. Cliquez sur "Upload" pour charger le programme dans l'appareil![Product Name Screen Shot](https://docs.platformio.org/en/latest/_images/platformio-ide-vscode-build-project.png)
 
 _Pour plus de détails, référez vous à la [Documentation PlatformIO](https://docs.platformio.org/en/latest/ide/vscode.html)_
 
