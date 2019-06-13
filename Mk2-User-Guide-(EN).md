@@ -103,3 +103,7 @@ Calibration order of the servomotors:
 3. The other fingers (middle, ring and ear)
 
 Once all stops have been defined, the hand will resume normal operation.
+
+### Change the direction of rotation of the servomotors
+
+Long press **Button 4** to reverse the direction of motor rotation.
