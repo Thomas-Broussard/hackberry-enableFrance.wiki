@@ -92,9 +92,13 @@ Pour chaque servomoteurs, l'utilisateur devra donc :
 4. Valider
 
 Ordre d'étalonnage des servomoteurs : 
-Calibration order of the servomotors:
 1. Pouce
 2. Index
 3. Les trois autres doigts (majeur,annulaire, auriculaire)
 
 Une fois que toutes les positions de butée sont définies, la main va reprendre son fonctionnement normal.
+
+
+### Changer le sens de rotation des moteurs
+
+Faites un appui long sur le **Bouton 4** pour inverser le sens de rotation des moteurs.
