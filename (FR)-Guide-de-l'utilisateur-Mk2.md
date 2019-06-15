@@ -2,8 +2,8 @@
 
 Deux méthodes sont envisageable : 
 
-* Charger le programme avec XLoader
-* Charger le programme avec PlatformIO
+* [Flasherla carte Hackberry avec XLoader](https://github.com/Thomas-Broussard/hackberry-enableFrance/wiki/(FR)-Flasher-la-carte-Hackberry-avec-XLoader)
+* [Flasher la carte Hackberry avec PlatformIO](https://github.com/Thomas-Broussard/hackberry-enableFrance/wiki/(FR)-Flasher-la-carte-Hackberry-avec-PlatformIO)
 
 
 # 2 - Fonctionnement des boutons
