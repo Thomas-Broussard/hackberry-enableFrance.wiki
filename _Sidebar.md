@@ -1,3 +1,3 @@
-[(EN) Mk2 User Guide](https://github.com/Thomas-Broussard/hackberry-enableFrance/wiki/(EN)-Mk2-User-Guide)
+<img src="https://images-na.ssl-images-amazon.com/images/I/612-eO6gP3L._SL1500_.jpg" width="18" height="12"> [Mk2 User Guide](https://github.com/Thomas-Broussard/hackberry-enableFrance/wiki/(EN)-Mk2-User-Guide)
 
-[(FR) Guide de l'utilisateur Mk2](https://github.com/Thomas-Broussard/hackberry-enableFrance/wiki/(FR)-Guide-de-l'utilisateur-Mk2)
+<img src="https://cdn.countryflags.com/thumbs/france/flag-400.png" width="18" height="12"> [Guide de l'utilisateur Mk2](https://github.com/Thomas-Broussard/hackberry-enableFrance/wiki/(FR)-Guide-de-l'utilisateur-Mk2)
