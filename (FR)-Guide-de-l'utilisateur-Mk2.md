@@ -54,9 +54,8 @@ Ordre d'étalonnage des servomoteurs :
 
 Une fois que toutes les positions de butée sont définies, la main va reprendre son fonctionnement normal.
 
-### Changer de main
-
-Faites un appui long sur le **Bouton 4** pour inverser le sens de rotation des moteurs.
 ### Changer le sens de rotation des moteurs
 
-Faites un appui long sur le **Bouton 4** pour inverser le sens de rotation des moteurs.
+Cela vous permet de changer l'orientation de la main (Main droite à main gauche, et inversement) ou de changer la logique de fonctionnement de la main (avoir une main fermée au repos, et une main ouverte lors de la contraction musculaire).
+
+Faites un appui long sur le **Bouton 4** pour inverser le sens de rotation des moteurs. 
