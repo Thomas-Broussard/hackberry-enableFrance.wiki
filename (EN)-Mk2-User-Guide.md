@@ -57,4 +57,5 @@ Once all stops have been defined, the hand will resume normal operation.
 
 ### Change the direction of rotation of the servomotors
 
+This allows you to change the orientation of the hand (Right hand to left hand, and vice versa) or change the operating logic of the hand (have a closed hand at rest, and an open hand during muscle contraction).
 Long press **Button 4** to reverse the direction of motor rotation.
