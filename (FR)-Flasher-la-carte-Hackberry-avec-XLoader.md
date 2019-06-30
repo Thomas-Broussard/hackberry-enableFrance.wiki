@@ -11,9 +11,9 @@ Il vous permettra de charger rapidement le dernier logiciel stable dans votre ma
 
 2. Sélectionner le fichier à flasher, dans le répertoire **_hex_files/_**
 
-![image2](https://user-images.githubusercontent.com/26286587/59447896-6068b900-8e04-11e9-91d2-6cda80b670f5.png)
+![image2](https://user-images.githubusercontent.com/26286587/60401032-1c9fde80-9b7c-11e9-9497-9ce156cabde8.png)
 
-_Choisissez le fichier correspondant à la main que vous souhaitez réaliser (**right_hand** pour une **main droite**, **left_hand** pour une **main gauche**)_
+_Choisissez le fichier **mk2_software.hex**_
 
 
 3. Renseigner ensuite les paramètres suivants : 
